@@ -1,10 +1,8 @@
-
-  <img src="https://giphy.com/gifs/kochstrasse-cute-illustration-nice-5UA8yzZgQeq3C02eA2" width="100"/>
-
+![image](https://github.com/Atews34/Portfolioe/assets/142510446/c6d30002-0a62-49f2-845e-8f0e7bcaea79)
 # Привет. Меня зовут Светлана. В настоящее время я ищу работу в качестве инженера QA.
-
+![image](https://github.com/Atews34/Portfolioe/assets/142510446/205e0edb-d63f-4ae1-b4f2-704b28895cbc)
 ## У меня есть опыт в веб-тестировании, тестирование API с помощью Postman, написание чек-листов и чит-листов, тест-кейсов, баг репортов, опыт использования команд манипулирования данными в pgAdmin и DBeaver.
-
+![image](https://github.com/Atews34/Portfolioe/assets/142510446/fe5a2e61-e2b5-4961-ac8f-869178684809)
 ### Также у меня есть такие знания, как:
 
 Операционная система на уровне продвинутого пользователя;
